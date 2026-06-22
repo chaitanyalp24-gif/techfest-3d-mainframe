@@ -1,0 +1,6 @@
+{
+  "name": "Techfest",
+  "description": "An interactive, futuristic quantum-mainframe portal for Techfest events, workshops, and high-performance AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
